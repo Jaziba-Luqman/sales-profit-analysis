@@ -1,0 +1,68 @@
+{
+  "total_sales": 2297200.86,
+  "total_profit": 286397.02,
+  "overall_margin": 0.12467217240315603,
+  "order_lines": 9994,
+  "distinct_orders": 5009,
+  "distinct_customers": 793,
+  "loss_lines": 1871,
+  "loss_line_share": 0.18721232739643787,
+  "avg_discount_line_weighted": 0.15620272163297977,
+  "discount_ge_30": {
+    "lines": 1393,
+    "sales": 362770.15,
+    "profit": -135376.06,
+    "margin": -0.3731730851467096,
+    "sales_share": 0.15791834143428993
+  },
+  "discount_gt_20": {
+    "lines": 1393,
+    "sales": 362770.15,
+    "profit": -135376.06,
+    "margin": -0.3731730851467096
+  },
+  "discount_le_20": {
+    "lines": 8601,
+    "sales": 1934430.71,
+    "profit": 421773.08,
+    "margin": 0.21803473001676166
+  },
+  "discount_profit_correlation_line_level": -0.21948745637178596,
+  "discount_margin_correlation_line_level": -0.8644522856001058,
+  "best_profit_month": {
+    "order_month": "2017-12",
+    "order_lines": 352,
+    "distinct_orders": 176,
+    "sales": 96999.043,
+    "profit": 17885.3093,
+    "avg_discount": 0.13542613636363637,
+    "loss_lines": 58,
+    "profit_margin": 0.18438645111168778,
+    "sales_3m_avg": 78699.5846,
+    "profit_3m_avg": 12713.286433333333
+  },
+  "worst_profit_month": {
+    "order_month": "2016-01",
+    "order_lines": 58,
+    "distinct_orders": 29,
+    "sales": 18174.0756,
+    "profit": -3281.007,
+    "avg_discount": 0.17793103448275863,
+    "loss_lines": 16,
+    "profit_margin": -0.18053226322003416,
+    "sales_3m_avg": 55449.47093333333,
+    "profit_3m_avg": 4998.229933333332
+  },
+  "best_sales_month": {
+    "order_month": "2018-11",
+    "order_lines": 459,
+    "distinct_orders": 261,
+    "sales": 118447.825,
+    "profit": 9690.1037,
+    "avg_discount": 0.16098039215686274,
+    "loss_lines": 98,
+    "profit_margin": 0.08180904714797423,
+    "sales_3m_avg": 94697.13339999999,
+    "profit_3m_avg": 9985.644933333331
+  }
+}

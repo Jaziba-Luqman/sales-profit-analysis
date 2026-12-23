@@ -1,0 +1,16 @@
+{
+  "dataset": "Sample Superstore (fictional retail practice dataset)",
+  "downloaded_from": "https://raw.githubusercontent.com/leonism/sample-superstore/master/data/superstore.csv",
+  "mirror_repository": "https://github.com/leonism/sample-superstore",
+  "forecasting_extract": "https://www.kaggle.com/datasets/rohitsahoo/sales-forecasting",
+  "forecasting_extract_note": "The rohitsahoo/sales-forecasting train.csv is a sales-forecasting extract without Profit/Discount/Quantity, so it cannot answer this project question. The full Sample Superstore copy above was used instead.",
+  "full_dataset_reference": "https://www.kaggle.com/datasets/vivek468/superstore-dataset-final",
+  "licence_note": "No licence file was present in the GitHub mirror. Related Kaggle copies describe the data as Tableau sample/educational material with unclear or 'other' licence terms. Raw data is therefore not redistributed in this package; only derived summaries, code, charts and a documented download step are included.",
+  "raw_sha256": "af443ca30d732c886f7a1d603f9492f98e9a88c268d47cbc146fe758b1f5d65d",
+  "raw_rows_including_appended_people_returns": 10800,
+  "clean_order_lines": 9994,
+  "order_date_range": [
+    "2015-01-03",
+    "2018-12-30"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "source_url": "https://raw.githubusercontent.com/leonism/sample-superstore/master/data/superstore.csv",
+  "source_repo": "https://github.com/leonism/sample-superstore",
+  "forecasting_extract_url": "https://www.kaggle.com/datasets/rohitsahoo/sales-forecasting",
+  "full_dataset_reference": "https://www.kaggle.com/datasets/vivek468/superstore-dataset-final",
+  "raw_sha256": "af443ca30d732c886f7a1d603f9492f98e9a88c268d47cbc146fe758b1f5d65d",
+  "raw_rows": 10800,
+  "raw_columns": 21,
+  "non_order_rows_removed": 806,
+  "clean_order_lines": 9994,
+  "clean_columns_original": 21,
+  "distinct_orders": 5009,
+  "distinct_customers": 793,
+  "distinct_products": 1862,
+  "order_date_min": "2015-01-03",
+  "order_date_max": "2018-12-30",
+  "ship_date_min": "2015-01-07",
+  "ship_date_max": "2019-01-05",
+  "missing_after_cleaning": {
+    "Postal Code": 11
+  },
+  "exact_duplicate_rows": 0,
+  "business_duplicate_rows_excluding_row_id": 1,
+  "duplicate_decision": "Retained both rows: Row IDs differ; no source evidence proves either is an error. Sensitivity totals show the effect of dropping one.",
+  "totals_if_business_duplicate_dropped": {
+    "sales": 2296919.49,
+    "profit": 286409.08
+  },
+  "whitespace_label_cells_before_trim": {},
+  "label_values": {
+    "Segment": [
+      "Consumer",
+      "Corporate",
+      "Home Office"
+    ],
+    "Region": [
+      "Central",
+      "East",
+      "South",
+      "West"
+    ],
+    "Category": [
+      "Furniture",
+      "Office Supplies",
+      "Technology"
+    ],
+    "Sub-Category": [
+      "Accessories",
+      "Appliances",
+      "Art",
+      "Binders",
+      "Bookcases",
+      "Chairs",
+      "Copiers",
+      "Envelopes",
+      "Fasteners",
+      "Furnishings",
+      "Labels",
+      "Machines",
+      "Paper",
+      "Phones",
+      "Storage",
+      "Supplies",
+      "Tables"
+    ],
+    "Ship Mode": [
+      "First Class",
+      "Same Day",
+      "Second Class",
+      "Standard Class"
+    ]
+  },
+  "ranges": {
+    "sales_min": 0.444,
+    "sales_max": 22638.48,
+    "profit_min": -6599.978,
+    "profit_max": 8399.976,
+    "quantity_min": 1,
+    "quantity_max": 14,
+    "discount_min": 0.0,
+    "discount_max": 0.8,
+    "discount_values": [
+      0.0,
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.32,
+      0.4,
+      0.45,
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ]
+  },
+  "invalid_checks": {
+    "sales_le_zero": 0,
+    "quantity_le_zero": 0,
+    "discount_outside_0_1": 0,
+    "ship_before_order": 0,
+    "loss_making_lines": 1871
+  },
+  "reconciliation_differences": {
+    "category": {
+      "sales_diff": -0.0,
+      "profit_diff": 0.0
+    },
+    "segment": {
+      "sales_diff": -0.0,
+      "profit_diff": 0.0
+    },
+    "region": {
+      "sales_diff": -0.0,
+      "profit_diff": 0.0
+    },
+    "sub_category": {
+      "sales_diff": 0.0,
+      "profit_diff": 0.0
+    },
+    "discount_band": {
+      "sales_diff": 0.0,
+      "profit_diff": 0.0
+    },
+    "monthly": {
+      "sales_diff": -0.0,
+      "profit_diff": 0.0
+    },
+    "yearly": {
+      "sales_diff": -0.0,
+      "profit_diff": 0.0
+    }
+  }
+}
