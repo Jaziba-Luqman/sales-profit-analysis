@@ -1,0 +1,12 @@
+# Raw dataset: source licence is unclear; never commit or redistribute it.
+data/raw/
+superstore.csv
+Sample - Superstore.csv
+
+# Python / Jupyter local artefacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
